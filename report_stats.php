@@ -2,8 +2,8 @@
 /**
  * Reading Statistics Report - Collection Reading On Site
  * 
- * @Created by          : Drajat Hasan
- * @Date                : 2023-12-01
+ * @Created by          : Erwan Setyo Budi
+ * @Date                : 2025-10-28
  * @File name           : reading_statistics.php
  */
 
@@ -265,4 +265,5 @@ if (!$reportView) {
     $content = ob_get_clean();
     // include the page template
     require SB.'/admin/'.$sysconf['admin_template']['dir'].'/pop_iframe_tpl.php';
+
 }
